@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Você Decide o Futuro da I.A.</title>
+  </head>
+  <body>
+    <header class="cabecalho">
+      <span class="badge-status">● SIMULAÇÃO ATIVA</span>
+      <h1 class="titulo-principal">Você Decide o Futuro da IA</h1>
+      <p class="subtitulo">Suas escolhas moldam o impacto da tecnologia na sociedade.</p>
+    </header>
+
+    <div class="caixa-progresso">
+      <div class="trilho-progresso">
+        <div class="preenchimento-progresso" id="barra-progresso"></div>
+      </div>
+    </div>
+
+    <main class="caixa-principal">
+      <div class="caixa-inicio">
+        <p class="instrucao">Digite seu nome para iniciar a simulação:</p>
+        <input type="text" id="nome-usuario" placeholder="Seu nome aqui..." />
+        <button id="btn-iniciar">Iniciar Simulação</button>
+      </div>
+
+      <div class="caixa-perguntas" style="display: none;"></div>
+      <div class="caixa-alternativas" style="display: none;"></div>
+      
+      <div class="caixa-resultado" style="display: none;">
+        <h2>Relatório de Impacto</h2>
+        <p class="texto-resultado"></p>
+        <button id="btn-reiniciar" class="btn-reiniciar">Reiniciar Simulação</button>
+      </div>
+    </main>
+
+    <footer class="rodape">
+      <p>Projeto de Tecnologia | O Futuro da Inteligência Artificial</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
